@@ -3,7 +3,7 @@
   "printed": [
     {
       "name": "Ten-beat worked example",
-      "source": "Triadex Muse Programming Manual, worked table; User Manual p. 19 for the gate",
+      "source": "Triadex Muse Programming Manual, pp. 2 and 3, worked example",
       "slides": "C1 B4 B2 B7 OFF B1 B3 B6",
       "from": 1,
       "b1": [1, 0, 1, 1, 0, 0, 1, 0, 0, 1],

@@ -46,11 +46,15 @@ interface Sounding {
 }
 
 export class Performer {
-  readonly ensemble: Ensemble;
   private sounding: (Sounding | null)[] = [];
 
-  constructor(private piece: Piece) {
-    this.ensemble = new Ensemble(programmeOf(piece));
+  constructor(private piece: Piece, readonly ensemble = new Ensemble(programmeOf(piece))) {}
+
+  /** A copy to run ahead with. */
+  fork(): Performer {
+    const p = new Performer(this.piece, this.ensemble.fork());
+    p.sounding = [...this.sounding];
+    return p;
   }
 
   get current(): Piece {

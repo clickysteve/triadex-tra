@@ -13,7 +13,7 @@ export interface Scale {
 }
 
 export const SCALES: readonly Scale[] = [
-  { id: 'major', name: 'MAJOR (ORIGINAL)', steps: [0, 2, 4, 5, 7, 9, 11] },
+  { id: 'major', name: 'MAJOR', steps: [0, 2, 4, 5, 7, 9, 11] },
   { id: 'dorian', name: 'DORIAN', steps: [0, 2, 3, 5, 7, 9, 10] },
   { id: 'phrygian', name: 'PHRYGIAN', steps: [0, 1, 3, 5, 7, 8, 10] },
   { id: 'lydian', name: 'LYDIAN', steps: [0, 2, 4, 6, 7, 9, 11] },
@@ -44,14 +44,14 @@ export type Tuning =
 export const DIVISORS: readonly number[] = [232, 207, 184, 174, 155, 138, 123, 116];
 
 export const TUNINGS: readonly Tuning[] = [
-  { id: 'divider', name: '8-BIT DIVIDER (ORIGINAL)', kind: 'divider' },
+  { id: 'divider', name: '8-BIT DIVIDER', kind: 'divider' },
   { id: 'equal', name: 'EQUAL, 12', kind: 'equal', divisions: 0, period: 1200 },
   { id: 'just', name: 'JUST, 5-LIMIT', kind: 'cents', cents: [0, 111.73, 203.91, 315.64, 386.31, 498.04, 590.22, 701.96, 813.69, 884.36, 1017.6, 1088.27] },
   { id: 'pythagorean', name: 'PYTHAGOREAN', kind: 'cents', cents: [0, 113.69, 203.91, 294.13, 407.82, 498.04, 611.73, 701.96, 815.64, 905.87, 996.09, 1109.78] },
-  { id: 'meantone', name: 'MEANTONE, 1/4 COMMA', kind: 'cents', cents: [0, 76.05, 193.16, 310.26, 386.31, 503.42, 579.47, 696.58, 772.63, 889.74, 1006.84, 1082.89] },
-  { id: 'harmonic', name: 'HARMONICS 16 TO 32', kind: 'cents', cents: [0, 104.96, 203.91, 297.51, 386.31, 470.78, 551.32, 701.96, 840.53, 905.87, 968.83, 1088.27] },
-  { id: 'five', name: 'FIVE EQUAL (SLENDRO)', kind: 'equal', divisions: 5, period: 1200 },
-  { id: 'seven', name: 'SEVEN EQUAL', kind: 'equal', divisions: 7, period: 1200 },
+  { id: 'meantone', name: 'MEANTONE', kind: 'cents', cents: [0, 76.05, 193.16, 310.26, 386.31, 503.42, 579.47, 696.58, 772.63, 889.74, 1006.84, 1082.89] },
+  { id: 'harmonic', name: 'HARMONICS 16-32', kind: 'cents', cents: [0, 104.96, 203.91, 297.51, 386.31, 470.78, 551.32, 701.96, 840.53, 905.87, 968.83, 1088.27] },
+  { id: 'five', name: 'EQUAL, 5', kind: 'equal', divisions: 5, period: 1200 },
+  { id: 'seven', name: 'EQUAL, 7', kind: 'equal', divisions: 7, period: 1200 },
   { id: 'bohlen', name: 'BOHLEN-PIERCE', kind: 'equal', divisions: 13, period: 1901.955 },
 ];
 
